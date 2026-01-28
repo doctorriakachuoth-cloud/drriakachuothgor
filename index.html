@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DR RIAK ACHUOTH GOR | Academic Scholar & Professor</title>
+    <meta name="description" content="Dr. Riak Achuoth Gor - Dual Ph.D. holder, Academic Scholar, Research Professor at ANU, and Founder of Nhialic University. Specializing in Architecture, Design, and Nation Building.">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1a2332;
+            --secondary: #c9a961;
+            --accent: #2d4a3e;
+            --light: #f5f3f0;
+            --text: #333;
+            --text-light: #666;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Crimson Text', serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 35, 50, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: all 0.3s;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--secondary);
+            font-family: 'Crimson Text', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary) 0%, #2d3a4f 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="80" cy="20" r="40" fill="none" stroke="%23c9a961" stroke-width="0.5" opacity="0.1"/><circle cx="80" cy="20" r="60" fill="none" stroke="%23c9a961" stroke-width="0.5" opacity="0.05"/></svg>');
+            background-size: cover;
+            opacity: 0.3;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content {
+            color: var(--white);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero-subtitle {
+            color: var(--secondary);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .hero-title span {
+            color: var(--secondary);
+            display: block;
+            font-size: 1.5rem;
+            margin-top: 0.5rem;
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--secondary);
+            font-family: 'Crimson Text', serif;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--primary);
+            border-color: var(--secondary);
+        }
+
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(201, 169, 97, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: var(--white);
+            color: var(--primary);
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeIn 1.5s ease;
+        }
+
+        .hero-image-container {
+            width: 100%;
+            height: 600px;
+            background: linear-gradient(135deg, #2d3a4f, var(--primary));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 3px solid var(--secondary);
+        }
+
+        .hero-image-placeholder {
+            width: 80%;
+            height: 80%;
+            background: linear-gradient(45deg, rgba(201, 169, 97, 0.1), rgba(255, 255, 255, 0.05));
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 6rem;
+            border: 2px dashed rgba(201, 169, 97, 0.3);
+        }
+
+        .hero-image-badge {
+            position: absolute;
+            bottom: 30px;
+            right: -20px;
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 1rem 2rem;
+            font-weight: 700;
+            border-radius: 10px;
+            box-shadow: var(--shadow-lg);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--secondary);
+        }
+
+        .section-subtitle {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 1.5rem auto 0;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--white);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .about-card {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            position: sticky;
+            top: 100px;
+        }
+
+        .about-card h3 {
+            color: var(--secondary);
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .credential-list {
+            list-style: none;
+        }
+
+        .credential-list li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .credential-list li:last-child {
+            border-bottom: none;
+        }
+
+        .credential-list i {
+            color: var(--secondary);
+            width: 20px;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            color: var(--text);
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, rgba(201, 169, 97, 0.2) 0%, rgba(201, 169, 97, 0.2) 100%);
+            padding: 0.2rem 0.5rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* Education Timeline */
+        .education {
+            background: var(--light);
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: var(--secondary);
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            position: relative;
+            width: 50%;
+            padding: 0 2rem;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            text-align: left;
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            position: relative;
+            border-left: 4px solid var(--secondary);
+            transition: transform 0.3s;
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-date {
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-title {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-institution {
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: var(--secondary);
+            border: 4px solid var(--white);
+            border-radius: 50%;
+            top: 2rem;
+            box-shadow: 0 0 0 4px var(--secondary);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -10px;
+        }
+
+        /* Expertise Grid */
+        .expertise {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .expertise .section-title {
+            color: var(--white);
+        }
+
+        .expertise .section-title::after {
+            background: var(--secondary);
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .expertise-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(201, 169, 97, 0.3);
+            padding: 2.5rem;
+            border-radius: 15px;
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+        }
+
+        .expertise-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+            border-color: var(--secondary);
+            box-shadow: 0 10px 30px rgba(201, 169, 97, 0.2);
+        }
+
+        .expertise-icon {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .expertise-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+
+        .expertise-card p {
+            opacity: 0.8;
+            line-height: 1.8;
+        }
+
+        /* Publications Section */
+        .publications {
+            background: var(--white);
+        }
+
+        .publication-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .publication-item {
+            display: flex;
+            gap: 2rem;
+            padding: 2.5rem;
+            background: var(--light);
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            transition: all 0.3s;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .publication-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow);
+        }
+
+        .publication-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--secondary);
+            opacity: 0.5;
+            font-family: 'Crimson Text', serif;
+            line-height: 1;
+        }
+
+        .publication-content h3 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .publication-meta {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .publication-content p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, var(--primary), #2d3a4f);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(201, 169, 97, 0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        .contact .section-title {
+            color: var(--white);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info h3 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+
+        .contact-info p {
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            line-height: 1.8;
+        }
+
+        .contact-details {
+            list-style: none;
+        }
+
+        .contact-details li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-details i {
+            color: var(--secondary);
+            font-size: 1.3rem;
+            width: 30px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--secondary);
+            font-size: 1.3rem;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .contact-form {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(201, 169, 97, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(201, 169, 97, 0.3);
+            border-radius: 8px;
+            color: var(--white);
+            font-family: inherit;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: #0f1419;
+            color: var(--white);
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(201, 169, 97, 0.3);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .footer-logo {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.8rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+        }
+
+        .footer-text {
+            opacity: 0.7;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .copyright {
+            opacity: 0.5;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-stats {
+                justify-content: center;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .about-card {
+                position: relative;
+                top: 0;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 60px;
+                text-align: left !important;
+            }
+
+            .timeline-dot {
+                left: 10px !important;
+                right: auto !important;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 2rem;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">DR. RIAK A.G.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-subtitle">Academic Scholar & Research Professor</div>
+                <h1 class="hero-title">DR RIAK ACHUOTH GOR <span>Dual Ph.D. in Art | Architecture & Design</span></h1>
+                <p class="hero-description">
+                    South Sudanese Academic Scholar and Research Professor at Australian National University (ANU) and Open University. 
+                    Founder of Nhialic University. Specializing in Nation Building through Architecture, Design, and Systems Thinking. 
+                    Youngest dual Ph.D. holder in South Sudan's history.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Ph.D. Degrees</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Honorary Masters</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">84+</div>
+                        <div class="stat-label">Certificates</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <a href="#publications" class="btn btn-outline">View Publications</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-container">
+                    <div class="hero-image-placeholder">
+                        <i class="fas fa-user-graduate"></i>
+                        <span style="font-size: 1rem; margin-top: 1rem; opacity: 0.7;">Dr. R.A. Gor</span>
+                    </div>
+                    <div class="hero-image-badge">
+                        Est. 1990s<br>
+                        <small>South Sudan</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Academic Biography</h2>
+                <p class="section-subtitle">
+                    From war-torn Southern Sudan to becoming a distinguished academic scholar and the youngest dual Ph.D. holder in South Sudan's history.
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-card reveal">
+                    <h3><i class="fas fa-award"></i> Academic Credentials</h3>
+                    <ul class="credential-list">
+                        <li>
+                            <i class="fas fa-graduation-cap"></i>
+                            <span><strong>2 Ph.D.s</strong> in Art (Architecture & Design)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-certificate"></i>
+                            <span><strong>3 Honorary Masters</strong> in Art, History & Religion</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-university"></i>
+                            <span><strong>2 Bachelor's</strong> in Commerce (Accounting & Monetary Policy)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-star"></i>
+                            <span><strong>5 Accreditations</strong> & 84+ Certificates</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-briefcase"></i>
+                            <span><strong>Research Professor</strong> @ ANU & Open University</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="about-text reveal">
+                    <h3>Building Nations Through Knowledge</h3>
+                    <p>
+                        Born in the war-torn region of Southern Sudan in the early 1990s, Dr. Riak Achuoth Gor has transcended tremendous personal struggles to become a <span class="highlight">successful and acclaimed scholar</span>, author, and ambassador for positive change. Now based in Melbourne, Australia, he represents the pinnacle of academic excellence and resilience.
+                    </p>
+                    <p>
+                        As the <span class="highlight">youngest dual Ph.D. holder in South Sudanese history</span> at the age of 28, Dr. Gor has established himself as a leading voice in architectural philosophy, design theory, and nation-building strategies. His work focuses on the <span class="highlight">durability of architecture and design in building South Sudan</span>, examining how physical infrastructure intersects with cultural identity and social systems.
+                    </p>
+                    <p>
+                        Beyond academia, Dr. Gor serves as the <strong>Founder and CEO of Nhialic University</strong> in South Sudan, Executive Director at Futurevoices Inc, and Advisor at Doxa Youth Foundation. His holistic approach combines <span class="highlight">People, Systems, and Places</span> management with financial literacy, spiritual leadership, and community development.
+                    </p>
+                    <p>
+                        "I share my story for social-emotional learning through the arts of understanding life skills, business and philanthropy. I offer experiences with Monetary and Finance, education and healthy living – so that together we can create positive, global awakening of understanding everything in our life."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Educational Journey</h2>
+                <p class="section-subtitle">30 years of continuous learning and academic excellence across multiple disciplines.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2018 - 2021</div>
+                        <h3 class="timeline-title">Dual Doctoral Degrees (Ph.D.)</h3>
+                        <div class="timeline-institution">Open University (Kingdom University), Melbourne</div>
+                        <p>Doctorial of Doctrine in Art specializing in Philosophy of Historical Architecture and Modern Design. Double Ph.D. dissertation on durability of architecture in nation-building contexts.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2014 - 2017</div>
+                        <h3 class="timeline-title">Honorary Master Degrees (3)</h3>
+                        <div class="timeline-institution">Open University / Charis Bible Paradise University</div>
+                        <p>Honorary Master of Art in Architecture-Design, Master in History (Ancient Empires), and Master in Religion Studies (African Spirituality & World Religions). Specialized in architectural history and comparative spirituality.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2010 - 2013</div>
+                        <h3 class="timeline-title">Bachelor of Commerce (Dual)</h3>
+                        <div class="timeline-institution">Australian Catholic University, Melbourne</div>
+                        <p>Double Bachelor's specializing in Financial Accounting and Management Accounting (Monetary Policy) with minor in Information Intelligence Technology (AI). Focus on financial systems and monetary theory.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2006 - 2009</div>
+                        <h3 class="timeline-title">Victorian Certificate of Education</h3>
+                        <div class="timeline-institution">Wellington Secondary College, Australia</div>
+                        <p>Secondary education completing Years 9-12 in Victoria, Australia. Served as Student Vice President for Planning and Organization of Student Activities (2007-2010).</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-content">
+                        <div class="timeline-date">2002 - 2005</div>
+                        <h3 class="timeline-title">Primary Education (K.C.P.E)</h3>
+                        <div class="timeline-institution">Shambe & Boarderfarm Primary, Kenya</div>
+                        <p>Kenya Certificate of Primary Education completed in Kakuma and Eldoret, Kenya. Early education amidst displacement from South Sudan conflict.</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise" id="expertise">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Areas of Expertise</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">
+                    Multidisciplinary specialization spanning architecture, finance, spirituality, and systems management.
+                </p>
+            </div>
+            
+            <div class="expertise-grid">
+                <div class="expertise-card reveal">
+                    <div class="expertise-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Architecture & Design Philosophy</h3>
+                    <p>Specialist in historical architecture and modern design with focus on durability and cultural integration in South Sudanese context. Research on building sustainable nations through architectural excellence.</p>
+                </div>
+
+                <div class="expertise-card reveal">
+                    <div class="expertise-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>Nation Building & Systems</h3>
+                    <p>Expert in building nations through the perspective of People, Systems, and Places. Developing frameworks for post-conflict reconstruction and institutional development in emerging nations.</p>
+                </div>
+
+                <div class="expertise-card reveal">
+                    <div class="expertise-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Monetary Policy & Finance</h3>
+                    <p>Financial literacy expert specializing in monetary skills, budgeting, investment strategies, taxation understanding, and superannuation management. Former Financial Analyst at JBwere Pty Ltd.</p>
+                </div>
+
+                <div class="expertise-card reveal">
+                    <div class="expertise-icon">
+                        <i class="fas fa-praying-hands"></i>
+                    </div>
+                    <h3>African Spirituality & Religion</h3>
+                    <p>Honorary Master in Religion Studies specializing in African Spirituality, ancient religious systems, and world religions. Public and spiritual leadership in Jieng Society cultural preservation.</p>
+                </div>
+
+                <div class="expertise-card reveal">
+                    <div class="expertise-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Leadership</h3>
+                    <p>Executive Director at Futurevoices Inc, Advisor at Doxa Youth Foundation, and mentor to disadvantaged youth. Focus on social-emotional learning and community capacity building.</p>
+                </div>
+
+                <div class="expertise-card reveal">
+                    <div class="expertise-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Academic Research & Writing</h3>
+                    <p>Author of academic journals, books on architecture and design, and theses on nation-building. Writer at DR RIAK ACHUOTH GOR'S Journal Pinnacles and media platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section class="publications" id="publications">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Selected Publications</h2>
+                <p class="section-subtitle">
+                    Books, dissertations, and academic works focused on architecture, nation-building, and South Sudanese development.
+                </p>
+            </div>
+            
+            <div class="publication-list">
+                <div class="publication-item reveal">
+                    <div class="publication-number">01</div>
+                    <div class="publication-content">
+                        <h3>The Durability of Architecture and Design: Building South Sudan</h3>
+                        <div class="publication-meta">Ph.D. Dissertation | 2021</div>
+                        <p>Comprehensive doctoral thesis examining sustainable architectural frameworks for post-conflict nation building in South Sudan. Explores integration of traditional Dinka architectural philosophy with modern design principles to create culturally resonant infrastructure.</p>
+                    </div>
+                </div>
+
+                <div class="publication-item reveal">
+                    <div class="publication-number">02</div>
+                    <div class="publication-content">
+                        <h3>DR Riak Achuoth Gor's Academic Journey</h3>
+                        <div class="publication-meta">Academic Biography | 2020</div>
+                        <p>Autobiographical account documenting the trajectory from war-torn Southern Sudan to becoming the youngest dual Ph.D. holder in South Sudanese history. Chronicles educational challenges, resilience strategies, and the role of academic excellence in displacement contexts.</p>
+                    </div>
+                </div>
+
+                <div class="publication-item reveal">
+                    <div class="publication-number">03</div>
+                    <div class="publication-content">
+                        <h3>Historical Architecture of Ancient Empires: Lessons for Modern South Sudan</h3>
+                        <div class="publication-meta">Honorary Master's Thesis | 2017</div>
+                        <p>Comparative analysis of architectural systems in ancient empires (Egyptian, Axumite, Nubian) and their applicability to modern South Sudanese state-building. Examines how monumental architecture serves national identity formation.</p>
+                    </div>
+                </div>
+
+                <div class="publication-item reveal">
+                    <div class="publication-number">04</div>
+                    <div class="publication-content">
+                        <h3>African Spirituality in Architectural Space: The Jieng Perspective</h3>
+                        <div class="publication-meta">Journal Article | 2019</div>
+                        <p>Examination of how Dinka (Jieng) spiritual beliefs influence spatial organization, orientation, and material selection in traditional and contemporary South Sudanese architecture. Published in DR RIAK ACHUOTH GOR'S Journal Pinnacles.</p>
+                    </div>
+                </div>
+
+                <div class="publication-item reveal">
+                    <div class="publication-number">05</div>
+                    <div class="publication-content">
+                        <h3>People-Systems-Places: A Framework for National Development</h3>
+                        <div class="publication-meta">Policy Paper | 2022</div>
+                        <p>Theoretical framework developed for Nhialic University curriculum proposing holistic approach to nation-building that addresses human capital (People), institutional frameworks (Systems), and physical infrastructure (Places) simultaneously.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">
+                    For academic collaborations, speaking engagements, consultancy, or research partnerships.
+                </p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info reveal">
+                    <h3>Contact Information</h3>
+                    <p>
+                        Available for academic consultations, architectural projects in South Sudan, 
+                        financial advisory services, and speaking engagements on nation-building, 
+                        African spirituality, and educational development.
+                    </p>
+                    
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>drriakachuothgor@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+61 432 884 583</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Melbourne, Victoria | Canberra, ACT | Gold Coast, QLD<br>Australia</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-university"></i>
+                            <span>Nhialic University, South Sudan</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form reveal">
+                    <form onsubmit="event.preventDefault(); alert('Thank you for your message. Dr. Gor will respond shortly.');">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Academic Collaboration / Consultancy / Speaking" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Your message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; border: none; cursor: pointer;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">DR RIAK ACHUOTH GOR</div>
+            <p class="footer-text">
+                Dual Ph.D. | Academic Scholar | Research Professor | Founder Nhialic University<br>
+                Building Nations Through Architecture, Design & Knowledge
+            </p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#publications">Publications</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <p class="copyright">
+                &copy; 2024 DR RIAK ACHUOTH GOR. All rights reserved.<br>
+                <small>Website designed for academic portfolio purposes.</small>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealOnScroll = () => {
+            const windowHeight = window.innerHeight;
+            const elementVisible = 150;
+
+            revealElements.forEach((element) => {
+                const elementTop = element.getBoundingClientRect().top;
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Trigger on load
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (current-scroll > 100) {
+                navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+            } else {
+                navbar.style.boxShadow = 'none';
+            }
+            
+            lastScroll = currentScroll;
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
